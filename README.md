@@ -1,12 +1,11 @@
 # Traitement des absences
 
-Application Streamlit qui traite toutes les feuilles d'un classeur Excel selon
-les règles du script fourni. Les résultats sont affichés par feuille, en synthèse,
-et sous forme de cumul par enseignant sur l'ensemble des feuilles. L'application
-permet aussi de sélectionner un enseignant pour afficher ses absences avec le
-jour, la séance et la feuille. Chaque tableau affiché peut être téléchargé
-individuellement en Excel. Le classeur global contient la synthèse, les résultats
-par feuille, le cumul par enseignant et les détails des absences.
+Application Streamlit qui traite toutes les feuilles d'un ou plusieurs classeurs
+Excel selon les règles du script fourni. Les résultats sont affichés par feuille,
+en synthèse, et sous forme de cumul par enseignant sur l'ensemble des fichiers.
+L'application permet aussi de sélectionner un enseignant pour afficher ses
+absences avec le jour, la séance et le fichier source. Chaque tableau affiché
+peut être téléchargé individuellement en Excel.
 
 ## Lancer l'application
 
